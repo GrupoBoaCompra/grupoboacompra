@@ -143,6 +143,24 @@ h2{font-size:24px;margin:0;line-height:1.2}
 #marina .like-row{border-color:var(--marina-line)}
 .soon{font-weight:700;font-size:13.5px;padding:9px 13px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;min-height:40px;border:1.5px dashed var(--marina);color:var(--marina)}
 @media (prefers-color-scheme: dark){.soon{border-color:#f0a8c4;color:#f0a8c4}}
+
+/* Loja própria GrupoBoaCompra */
+.store-card{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border:2px solid var(--green);border-radius:18px;padding:16px;margin:0 0 14px;text-decoration:none;color:var(--ink)}
+.store-card .sc-kicker{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.store-card .sc-name{font-weight:800;font-size:18px;line-height:1.3;margin-top:3px}
+.store-card .sc-desc{color:var(--muted);font-size:14px;line-height:1.45;margin-top:3px;max-width:44ch}
+.store-card .sc-cta{font-weight:800;font-size:14px;padding:11px 16px;border-radius:999px;background:var(--green);color:#fff;white-space:nowrap}
+#claudio .store-card{background:var(--claudio-surface);border-color:var(--claudio-gold);color:var(--claudio-ink)}
+#claudio .store-card .sc-kicker{color:var(--claudio-gold)}
+#claudio .store-card .sc-desc{color:var(--claudio-muted)}
+#claudio .store-card .sc-cta{background:var(--claudio-gold);color:#171d24}
+#titia .store-card{border-color:var(--titia)}
+#titia .store-card .sc-kicker{color:var(--titia)}
+#titia .store-card .sc-cta{background:var(--titia)}
+#marina .store-card{border-color:var(--marina)}
+#marina .store-card .sc-kicker{color:var(--marina)}
+#marina .store-card .sc-cta{background:var(--marina)}
+@media (prefers-color-scheme: dark){#marina .store-card .sc-kicker{color:#f0a8c4}}
 footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.7;margin-top:40px}
 footer a{color:inherit}
 </style>
@@ -159,7 +177,7 @@ footer a{color:inherit}
   <p class="tagline">Vários segmentos, uma curadoria só: o que a gente indica nas nossas páginas, a gente linka aqui.</p>
 </header>
 
-<p class="disclosure"><strong>#publicidade</strong> — os links desta página são de afiliado do Mercado Livre. Se você comprar por eles, o GrupoBoaCompra pode ganhar uma comissão, sem custo extra pra você. Preços conferidos em 10/12/2026 e podem mudar no site. As avaliações e quantidades de vendas mostradas nos cards são as das páginas dos próprios produtos no Mercado Livre, conferidas em 10/12/2026.</p>
+<p class="disclosure"><strong>#publicidade</strong> — os links desta página são de afiliado do Mercado Livre. Se você comprar por eles, o GrupoBoaCompra pode ganhar uma comissão, sem custo extra pra você. Preços conferidos em 10/12/2026 e podem mudar no site. As avaliações e quantidades de vendas mostradas nos cards são as das páginas dos próprios produtos no Mercado Livre, conferidas em 10/12/2026. Os cards “Loja GrupoBoaCompra” levam pra nossa loja própria de camisetas.</p>
 
 <div class="trust" aria-label="Segurança da compra">
   <div class="trust-item">
@@ -191,6 +209,10 @@ footer a{color:inherit}
   <div class="follow">
     <a href="https://www.tiktok.com/@titia.receitas" target="_blank" rel="noopener">TikTok · @titia.receitas</a>
   </div>
+  <a class="store-card" href="https://youdraw.store/grupoboacompra/busca" target="_blank" rel="noopener">
+    <span><span class="sc-kicker">Loja GrupoBoaCompra · camiseta</span><span class="sc-name" style="display:block">O ponto da Titia — R$ 79,90</span><span class="sc-desc" style="display:block">A frase da cozinha da titia, agora pra vestir. Tem mais estampas na loja.</span></span>
+    <span class="sc-cta">Ver na loja →</span>
+  </a>
   <div class="grid">
         <article class="prod">
           <a class="prod-media" href="https://www.mercadolivre.com.br/social/andremrocha?matt_word=andremrocha&matt_tool=57754619&forceInApp=true&ref=BFuubBP4uhCuNd8sz4MXEpcQplr4fXX%2F4XTqAWeRrC%2FlYV6xU%2Fxl3xIfnbgwl9VnZfJGeFVvfjGVfAguLgumCotKVHvS1VIcbZuFrkOm6lrIKGlIzyCPR5zrvItQHIza1sNjqsmP1O0CB6MaDOuygN6LokFfO5U4qbDPexnISYPfBI6pyrWFwCNGfz2FbJhb7DGk%2BROSQtGucsWpNH2WE4b2c0qYmONlwpFsaf0ErlcogUF7SVOHtO%2FirPGLVZueGfd30Q%3D%3D" target="_blank" rel="sponsored nofollow noopener" tabindex="-1" aria-hidden="true"><img src="assets/products/titia-organizadores.webp" alt="" loading="lazy" width="500" height="500" onerror="this.closest('.prod-media').classList.add('media-ph');this.remove()"></a>
@@ -292,6 +314,10 @@ footer a{color:inherit}
     <a href="https://www.youtube.com/@Crascla" target="_blank" rel="noopener">YouTube · @Crascla</a>
     <a href="https://br.pinterest.com/claudioras0836/" target="_blank" rel="noopener">Pinterest · @claudioras0836</a>
   </div>
+  <a class="store-card" href="https://youdraw.store/grupoboacompra/busca" target="_blank" rel="noopener">
+    <span><span class="sc-kicker">Loja GrupoBoaCompra · camiseta</span><span class="sc-name" style="display:block">Direção, não pressa — R$ 79,90</span><span class="sc-desc" style="display:block">A reflexão do Claudio virou camiseta. Tem mais estampas na loja.</span></span>
+    <span class="sc-cta">Ver na loja →</span>
+  </a>
   <div class="grid">
         <article class="prod">
           <a class="prod-media" href="https://www.mercadolivre.com.br/social/andremrocha?matt_word=andremrocha&matt_tool=57754619&forceInApp=true&ref=BBWVukkExuULYQDT8y01d2MKrC%2F7iHfBGXpeKMsWxPS6uqERRPHpXotRZmqhWYnhA2WGBNPUrn05mMunT4fD%2FSPb5aFJEuFi0W410g1ylT72ArYw6bCE6X8B9OZEOIVpF6rD04hxf0tarfay3FWBHs2WG8sVR%2BYrBG1kmcuU%2Fbsc%2Bh22OgFTP%2FQsb6MPKaa386r1SUblZzxVA7AWa0lDFUF3Q0ntz9xO%2F7AqgO7G%2FdQeRB6MkFSDITKu0hUjIsQfG0kjtdDN8jnqzarl" target="_blank" rel="sponsored nofollow noopener" tabindex="-1" aria-hidden="true"><img src="assets/products/claudio-quadro.webp" alt="" loading="lazy" width="500" height="500" onerror="this.closest('.prod-media').classList.add('media-ph');this.remove()"></a>
@@ -491,6 +517,10 @@ footer a{color:inherit}
 <section id="casa" data-conta="casa" aria-labelledby="casa-h">
   <div class="sec-head"><h2 id="casa-h">Casa que Funciona</h2></div>
   <p class="sec-sub">Casa pequena, casa com gatos e bolso da casa — ideias práticas no Pinterest, com link de produto em cada pin.</p>
+  <a class="store-card" href="https://youdraw.store/grupoboacompra/busca" target="_blank" rel="noopener">
+    <span><span class="sc-kicker">Loja GrupoBoaCompra · camiseta</span><span class="sc-name" style="display:block">Cabelo, casa e gato — R$ 79,90</span><span class="sc-desc" style="display:block">A camiseta da Mariana, da mesma casa que funciona. Tem mais estampas na loja.</span></span>
+    <span class="sc-cta">Ver na loja →</span>
+  </a>
   <div class="grid">
         <article class="prod">
           <a class="prod-media" href="https://www.mercadolivre.com.br/social/andremrocha?matt_word=andremrocha&matt_tool=57754619&forceInApp=true&ref=BNnfzcXXU%2BgVqaRUY%2BPMKVr4innUDBYMF26isNmZ8yet0VHC%2Ff1cen4BbQl2yFnglvo5djKSDplxgU9NOmUuH%2B1X77j9grde1KA2ER831ENYCk5PAQKdBxbS%2FiSAHAi%2Bv%2Fwe2iHnqoE1ev0lf%2BABEXdUxatCqEDL9neN%2FOgRRlMwRdz1%2BbqZdkHnWeZQHIKXhNVZDJDXfdjH%2FPPwYYI%2Fedq36QT5N9Kai%2F6bvpGVYg4aXj7vw3WCegOetjNS3t%2FxxdIf" target="_blank" rel="sponsored nofollow noopener" tabindex="-1" aria-hidden="true"><img src="assets/products/casa-espelho.webp" alt="" loading="lazy" width="500" height="500" onerror="this.closest('.prod-media').classList.add('media-ph');this.remove()"></a>
@@ -855,6 +885,10 @@ footer a{color:inherit}
 <section id="marina" data-conta="marina" aria-labelledby="marina-h">
   <div class="sec-head"><h2 id="marina-h">Marina</h2></div>
   <p class="sec-sub">Beleza e cabelo sem complicação: os produtos que a Marina usa e indica. Os links de compra estão chegando — por enquanto, os preços abaixo são de referência.</p>
+  <a class="store-card" href="https://youdraw.store/grupoboacompra/busca" target="_blank" rel="noopener">
+    <span><span class="sc-kicker">Loja GrupoBoaCompra · camiseta</span><span class="sc-name" style="display:block">Cabelo, casa e gato — R$ 79,90</span><span class="sc-desc" style="display:block">Do meu jeito, na camiseta. Tem mais estampas na loja.</span></span>
+    <span class="sc-cta">Ver na loja →</span>
+  </a>
   <div class="grid">
         <article class="prod">
           <div class="prod-media media-ph" aria-hidden="true"><span class="ph-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="13" rx="5"/><path d="M12 15.5V21"/><path d="M10 6h.01M14 6h.01M10 9.5h.01M14 9.5h.01M12 12.5h.01"/></svg></span><span class="ph-label">Foto em breve</span></div>
